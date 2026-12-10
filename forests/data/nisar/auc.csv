@@ -1,0 +1,5 @@
+county,split,auc_cleared_vs_standing,n_cleared,n_standing,auc_2026_vs_standing,n_2026,flagged_2026
+whatcom,test,0.911,32,88,1.0,9,9
+whatcom,train,0.88,32,111,0.996,10,10
+skagit,test,0.913,63,219,1.0,21,21
+skagit,train,0.913,82,229,0.998,30,29
