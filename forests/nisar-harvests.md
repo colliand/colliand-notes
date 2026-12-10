@@ -2,7 +2,7 @@
 title: Can a radar satellite see a forest harvest?
 subtitle: NISAR from the AGU 2026 hackathon, checked against every harvest permit in Whatcom and Skagit counties
 date: 2026-12-10
-# thumbnail: img/share-nisar.jpg      (shown on the landing card and in share previews)
+thumbnail: img/nisar-example.png
 description: NISAR's L-band radar caught every 2026 clearcut in 1,077 harvest polygons across Whatcom and Skagit counties, and the drop stops at the permit line. Its false alarms came from bare ground that changes with the seasons, and they turned up mistakes in my optical record.
 tags: [NISAR, radar, SAR, forest harvest, whatcom.land]
 draft: true
@@ -105,6 +105,19 @@ It is 0.91 in both counties. Every polygon the optical record says was cut in 20
 cuts, because a polygon that was bare before NISAR's first look in October 2025 has nothing left to lose.
 
 ## Does the drop stop at the permit line?
+
+:::{figure} img/nisar-example.png
+:label: fig-example
+One 2026 clearcut on Washington DNR state trust land in Skagit County (three polygons of one permit, outlined in yellow).
+Left and middle: Sentinel-2 before and after. Right: NISAR HV change from autumn 2025 to autumn 2026 (one track,
+four passes each autumn), relative to the forest in the frame outside any filed harvest. Inside the polygons the echo
+fell a median 2.6 dB. The other large red patches in the frame all lie inside other harvests filed with DNR. The dark
+one at lower left still looks forested in mid-September, so I think it was cut later that autumn.
+:::
+
+Here is one example, picked from state land because it is typical rather than dramatic. The radar change fills the
+permit polygons and stops at their edges. Across all the polygons, month by month:
+
 
 ```{code-cell} python
 :tags: [remove-input]
