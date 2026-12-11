@@ -29,6 +29,25 @@ Notes with code cells get MyST's power button, which runs them in the page on my
 `binder/requirements.txt` (direct dependencies at the uv.lock versions, plus jupytext) on Python 3.13
 (`binder/runtime.txt`). After changing dependencies, run `make binder`.
 
+## Updating a published note
+
+`date:` is the day a note was first published. Never move it: readers cite it.
+
+When a later edit changes a **finding, a number or the method**, add a dated line saying what moved: at the top if it
+changes the conclusion, at the bottom otherwise. If a reader may have quoted the old number, strike it rather than
+delete it.
+
+```
+:::{note} Updated 2026-12-12
+Added coherence; standing-forest false alarms fell from 28 to 6.
+:::
+
+The radar flagged ~~28~~ 6 standing polygons (corrected 2026-12-12).
+```
+
+Typos, wording, links and added citations need no mark: git keeps them. A draft (`draft: true`) needs none either;
+the rule starts when it reaches `main`.
+
 ## Deploy
 
 Same flow as whatcom.land. Cloudflare Pages project `notes-colliand` is connected to this repo and builds it itself
