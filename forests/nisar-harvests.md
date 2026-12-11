@@ -72,6 +72,9 @@ The product is NASA's geocoded backscatter (GCOV), on a 10 m grid, in three rele
 Four tracks cover the two counties. I read only the pixels inside and around each polygon, by range requests to the
 NASA archive, so no 7 GB file was ever downloaded.
 
+If you are new to NISAR, as I am, start with the [NISAR Cookbook](https://asfopensarlab.github.io/NISAR_Cookbook/)
+from the Alaska Satellite Facility (Alex Lewandowski and Julia White). It shows how to find, load and plot GCOV data.
+
 ## How I tested it
 
 1. Every harvest polygon on whatcom.land: 335 in Whatcom and 742 in Skagit, from the Washington DNR Forest Practices
