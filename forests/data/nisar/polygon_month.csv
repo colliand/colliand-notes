@@ -1,0 +1,67 @@
+group,month,dhv_median,polygons,county
+before,2025-10,0.0,14,whatcom
+before,2025-11,0.0,14,whatcom
+before,2025-12,-0.1,14,whatcom
+before,2026-01,-0.03,14,whatcom
+before,2026-06,-1.67,14,whatcom
+before,2026-07,-1.0,14,whatcom
+before,2026-08,-2.02,14,whatcom
+before,2026-09,-0.94,14,whatcom
+before,2026-10,-0.65,14,whatcom
+before,2026-11,-0.63,14,whatcom
+before,2026-12,0.28,14,whatcom
+cleared 2026,2025-10,0.0,19,whatcom
+cleared 2026,2025-11,0.02,19,whatcom
+cleared 2026,2025-12,-0.24,19,whatcom
+cleared 2026,2026-01,0.11,19,whatcom
+cleared 2026,2026-06,-1.86,19,whatcom
+cleared 2026,2026-07,-1.72,19,whatcom
+cleared 2026,2026-08,-3.56,19,whatcom
+cleared 2026,2026-09,-2.94,19,whatcom
+cleared 2026,2026-10,-2.8,19,whatcom
+cleared 2026,2026-11,-2.42,19,whatcom
+cleared 2026,2026-12,-1.25,19,whatcom
+standing,2025-10,0.0,199,whatcom
+standing,2025-11,0.0,199,whatcom
+standing,2025-12,-0.15,199,whatcom
+standing,2026-01,0.09,199,whatcom
+standing,2026-06,-0.31,199,whatcom
+standing,2026-07,-0.14,199,whatcom
+standing,2026-08,-0.22,199,whatcom
+standing,2026-09,-0.18,199,whatcom
+standing,2026-10,-0.12,199,whatcom
+standing,2026-11,-0.1,199,whatcom
+standing,2026-12,-0.07,199,whatcom
+before,2025-10,0.0,29,skagit
+before,2025-11,0.0,29,skagit
+before,2025-12,0.0,29,skagit
+before,2026-01,0.19,29,skagit
+before,2026-06,-1.73,29,skagit
+before,2026-07,-1.18,29,skagit
+before,2026-08,-1.62,29,skagit
+before,2026-09,-1.0,29,skagit
+before,2026-10,-1.16,29,skagit
+before,2026-11,-0.39,29,skagit
+before,2026-12,0.07,29,skagit
+cleared 2026,2025-10,0.0,51,skagit
+cleared 2026,2025-11,0.03,51,skagit
+cleared 2026,2025-12,-0.17,51,skagit
+cleared 2026,2026-01,0.11,51,skagit
+cleared 2026,2026-06,-2.2,51,skagit
+cleared 2026,2026-07,-1.75,51,skagit
+cleared 2026,2026-08,-3.39,51,skagit
+cleared 2026,2026-09,-2.78,51,skagit
+cleared 2026,2026-10,-2.98,51,skagit
+cleared 2026,2026-11,-2.07,51,skagit
+cleared 2026,2026-12,-1.07,51,skagit
+standing,2025-10,0.0,448,skagit
+standing,2025-11,0.0,448,skagit
+standing,2025-12,-0.07,448,skagit
+standing,2026-01,0.13,448,skagit
+standing,2026-06,-0.25,448,skagit
+standing,2026-07,-0.15,448,skagit
+standing,2026-08,-0.16,448,skagit
+standing,2026-09,-0.06,448,skagit
+standing,2026-10,-0.19,448,skagit
+standing,2026-11,-0.0,448,skagit
+standing,2026-12,-0.01,448,skagit

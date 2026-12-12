@@ -46,6 +46,7 @@ project:
     - title: Drafts
       children:
         - file: earth-observation/sensor-design-space.md
+        - file: forests/nisar-harvests.md
   # END toc
 site:
   template: book-theme
