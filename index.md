@@ -11,6 +11,25 @@ I draft these notes with help from AI language models, working from analysis cod
 :::
 
 <!-- BEGIN cards (scripts/build_index.py) -->
+## Floods
+
+::::{grid} 1 2 2 3
+:::{card} How much of the Skagit and Nooksack floodplains went under water in December 2025?
+:link: floods/skagit-nooksack-flood-2025.md
+:header: 2026-12-11
+:footer: NISAR · Sentinel-1 · radar · floods · Skagit · Nooksack · whatcom.land
+![](floods/img/flood2025-timeline.png)
+Two radar satellites, one storm, and a rule that did not travel
+:::
+:::{card} How much of Whatcom was under water on 16 November 2021?
+:link: floods/nooksack-flood-2021.md
+:header: 2026-10-23
+:footer: Sentinel-1 · radar · floods · Nooksack · whatcom.land
+![](floods/img/share-nooksack-2021.jpg)
+Mapping a flood from radar, through the clouds
+:::
+::::
+
 ## Forests
 
 ::::{grid} 1 2 2 3
@@ -88,18 +107,6 @@ An experiment with deck.gl-raster and Sentinel-2
 :footer: Landsat · Mount Hood · Oregon
 ![](glaciers/img/share-hood-3d.jpg)
 Satellite images from 2013 to 2026, checked against maps made on the ground
-:::
-::::
-
-## Floods
-
-::::{grid} 1 2 2 3
-:::{card} How much of Whatcom was under water on 16 November 2021?
-:link: floods/nooksack-flood-2021.md
-:header: 2026-10-23
-:footer: Sentinel-1 · radar · floods · Nooksack · whatcom.land
-![](floods/img/share-nooksack-2021.jpg)
-Mapping a flood from radar, through the clouds
 :::
 ::::
 

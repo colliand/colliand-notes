@@ -1,8 +1,8 @@
 ---
 title: How much of the Skagit and Nooksack floodplains went under water in December 2025?
 subtitle: Two radar satellites, one storm, and a rule that did not travel
-date: 2026-12-10
-draft: true
+date: 2026-12-11
+draft: false
 thumbnail: img/flood2025-timeline.png
 description: Both rivers crested at major flood stage on 11 and 12 December 2025, under cloud. No satellite passed at the crest. Radar from Sentinel-1 and NASA's new NISAR saw 1,000 to 3,300 acres of open water in each floodplain over the next days, and about 1,000 acres still standing two weeks later.
 tags: [NISAR, Sentinel-1, radar, floods, Skagit, Nooksack, whatcom.land]

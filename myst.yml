@@ -22,6 +22,10 @@ project:
   toc:
   # BEGIN toc (scripts/build_index.py)
     - file: index.md
+    - title: Floods
+      children:
+        - file: floods/skagit-nooksack-flood-2025.md
+        - file: floods/nooksack-flood-2021.md
     - title: Forests
       children:
         - file: forests/nisar-harvests.md
@@ -40,16 +44,12 @@ project:
         - file: glaciers/mount-baker.md
         - file: glaciers/baker-bright-ice.md
         - file: glaciers/mount-hood.md
-    - title: Floods
-      children:
-        - file: floods/nooksack-flood-2021.md
     - title: Fires
       children:
         - file: fires/perry-severity.md
     - title: Drafts
       children:
         - file: earth-observation/sensor-design-space.md
-        - file: floods/skagit-nooksack-flood-2025.md
   # END toc
 site:
   template: book-theme
