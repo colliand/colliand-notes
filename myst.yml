@@ -49,6 +49,7 @@ project:
     - title: Drafts
       children:
         - file: earth-observation/sensor-design-space.md
+        - file: floods/skagit-nooksack-flood-2025.md
   # END toc
 site:
   template: book-theme
