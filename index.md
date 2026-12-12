@@ -11,6 +11,18 @@ I draft these notes with help from AI language models, working from analysis cod
 :::
 
 <!-- BEGIN cards (scripts/build_index.py) -->
+## Forests
+
+::::{grid} 1 2 2 3
+:::{card} Seeing Whatcom and Skagit harvests through the clouds
+:link: forests/nisar-harvests.md
+:header: 2026-12-11
+:footer: NISAR · radar · SAR · forest harvest · whatcom.land
+![](forests/img/nisar-example.png)
+NISAR radar from the AGU 2026 hackathon, checked against every harvest permit in both counties
+:::
+::::
+
 ## Law
 
 ::::{grid} 1 2 2 3

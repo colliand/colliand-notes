@@ -1,11 +1,11 @@
 ---
 title: Seeing Whatcom and Skagit harvests through the clouds
 subtitle: NISAR radar from the AGU 2026 hackathon, checked against every harvest permit in both counties
-date: 2026-12-10
+date: 2026-12-11
 thumbnail: img/nisar-example.png
 description: NISAR's L-band radar caught every 2026 clearcut in 1,077 harvest polygons across Whatcom and Skagit counties, and the drop stops at the permit line. Its false alarms came from bare ground that changes with the seasons, and they turned up mistakes in my optical record. A second radar signal, coherence, rejects nearly all of them.
 tags: [NISAR, radar, SAR, forest harvest, whatcom.land]
-draft: true
+draft: false
 kernelspec:
   name: python3
   display_name: Python 3

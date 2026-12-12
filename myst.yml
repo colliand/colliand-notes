@@ -22,6 +22,9 @@ project:
   toc:
   # BEGIN toc (scripts/build_index.py)
     - file: index.md
+    - title: Forests
+      children:
+        - file: forests/nisar-harvests.md
     - title: Law
       children:
         - file: law/climate-risk-scores-in-court.md
@@ -46,7 +49,6 @@ project:
     - title: Drafts
       children:
         - file: earth-observation/sensor-design-space.md
-        - file: forests/nisar-harvests.md
   # END toc
 site:
   template: book-theme
