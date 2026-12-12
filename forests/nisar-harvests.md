@@ -1,9 +1,9 @@
 ---
-title: Can a radar satellite see a forest harvest?
-subtitle: NISAR from the AGU 2026 hackathon, checked against every harvest permit in Whatcom and Skagit counties
+title: Seeing Whatcom and Skagit harvests through the clouds
+subtitle: NISAR radar from the AGU 2026 hackathon, checked against every harvest permit in both counties
 date: 2026-12-10
 thumbnail: img/nisar-example.png
-description: NISAR's L-band radar caught every 2026 clearcut in 1,077 harvest polygons across Whatcom and Skagit counties, and the drop stops at the permit line. Its false alarms came from bare ground that changes with the seasons, and they turned up mistakes in my optical record.
+description: NISAR's L-band radar caught every 2026 clearcut in 1,077 harvest polygons across Whatcom and Skagit counties, and the drop stops at the permit line. Its false alarms came from bare ground that changes with the seasons, and they turned up mistakes in my optical record. A second radar signal, coherence, rejects nearly all of them.
 tags: [NISAR, radar, SAR, forest harvest, whatcom.land]
 draft: true
 kernelspec:
@@ -34,6 +34,8 @@ Whatcom and Skagit counties.
 - Standing forest gives a steady radar signal all year. **Bare ground does not**: it is brighter when wet in winter and
   darker when dry in summer. That made false alarms, and half of the "standing" false alarms I checked had already
   been cut before 2024. My optical record had them wrong.
+- A second radar signal, **coherence**, also steps at the permit line, and it throws out nearly all of those false
+  alarms. It costs some real cuts, so for now radar flags and coherence confirms.
 :::
 
 ```{code-cell} python
@@ -189,6 +191,36 @@ b
 - None of the flagged polygons turned out to be a fresh cut that optical had missed.
 - The controls came out as expected.
 
+## A second signal: coherence
+
+NISAR also delivers interferograms (the GUNW product): two passes over the same ground, 12 days apart. **Coherence**
+says how alike the two passes look, from 0 (nothing in common) to 1 (identical). It is a different measurement from
+the strength of the echo, so it is a fair second opinion. I used 136 pairs over the two counties. They come only in
+HH (send and listen horizontal) on a 20 m grid, so the band just inside a polygon is about one and a half pixels wide.
+
+The textbook says bare ground stays coherent and a forest, its branches moving, does not. That held in winter: bare
+ground 0.57 to 0.70, standing forest 0.34 to 0.42. **By August it had flipped**: standing forest 0.71, cut ground
+0.55. I don't know why yet. My guess is that dry bare ground sends back so little echo that noise wins. Either way
+it is the same lesson as before: compare a season with the same season.
+
+The permit line shows up again. In winter, older cuts sit 0.11 to 0.14 above the forest just outside; standing
+polygons stay within 0.01 of zero all year. That is my hackathon hunch holding for a second, independent signal.
+
+Then I asked coherence to check the radar flags. Coherence change is autumn 2026 against autumn 2025, and the rule is:
+keep a flag only if coherence also rose by at least 0.14 (set on the tuning half). On the test half:
+
+| test polygons | flagged by HV | HV and coherence |
+|---|---|---|
+| cut in 2026 | 30 of 30 | 16 of 30 |
+| standing | 28 of 307 | 6 of 307 |
+| cut in 2025 | 38 of 50 | 0 of 50 |
+| cut before 2025 | 14 of 19 | 0 of 19 |
+
+Coherence throws out every flag on ground that was already bare, the seasonal false alarms from above, and most of
+the flags on standing forest. It is too strict on real cuts: it keeps only 16 of 30. A lower bar of 0.05 keeps 26 of
+30 with 10 standing flagged, but I chose that bar after looking at the test half, so it needs a fresh check next
+autumn.
+
 ## What I think this means
 
 Comparing winter with summer was the wrong test for radar. Comparing a month with the same month a year earlier
@@ -204,12 +236,11 @@ My working plan is a sequence of looks:
 1. Once a year, a clear summer optical look sets each polygon's status.
 2. The radar's seasonal swing checks it.
 3. Every radar pass watches for a drop against the same month last year and against the forest just outside the
-   polygon, with two tracks agreeing.
+   polygon, with two tracks agreeing, and coherence confirms it.
 4. A drop in the cloudy months marks a polygon as possibly cut, and the next clear optical look confirms it or not.
 
 I have not yet tested whether radar sees a cut sooner than the optical alerts. That needs the alert dates and the
-radar dates side by side for each polygon. It is the next experiment, along with radar coherence (whether two passes
-look alike, which falls on a moving canopy and stays high on bare ground) and the floods of December 2025, which
-fall inside the beta window.
+radar dates side by side for each polygon. That is the next experiment. Everything here is one year of data, with the
+early beta release on one side of every comparison, so I will repeat it next autumn with validated data on both sides.
 
 Is this a good way to use NISAR, or do you see problems?
